@@ -39,6 +39,12 @@ These examples answer the question: *"What does it actually look like when the f
 
 **Key takeaway:** All 8 agents ran in parallel and produced coherent, cross-referencing plans without coordination overhead. The output demonstrates the agency's ability to go from "find an opportunity" to "here's the full blueprint" in a single session.
 
+### [workflow-local-service-lead-system.md](./workflow-local-service-lead-system.md)
+
+**What:** A 90-day plan for a local marketing agency (CFME Marketing) to launch a lead system for home-service businesses — starting with residential cleaning in Montgomery County, MD — with a lead tracker template and unit-economics calculator in [`local-lead-system/`](./local-lead-system/).
+
+**Agents used:** Local Service Lead System Architect, Local Agency Prospector, Local Services Search Specialist, Speed-to-Lead Coordinator.
+
 ## Adding New Examples
 
 If you run an interesting multi-agent exercise, consider adding it here. Good examples show:

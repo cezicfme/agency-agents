@@ -222,6 +222,7 @@ Turning ad spend into measurable business outcomes.
 | ✍️ [Ad Creative Strategist](paid-media/paid-media-creative-strategist.md) | RSA copy, Meta creative, Performance Max assets | Creative launches, testing programs, ad fatigue refreshes |
 | 📺 [Programmatic & Display Buyer](paid-media/paid-media-programmatic-buyer.md) | GDN, DSPs, partner media, ABM display | Display planning, partner outreach, ABM programs |
 | 📱 [Paid Social Strategist](paid-media/paid-media-paid-social-strategist.md) | Meta, LinkedIn, TikTok, cross-platform social | Social ad programs, platform selection, audience strategy |
+| 📍 [Local Services Search Specialist](paid-media/paid-media-local-services-search-specialist.md) | Local Google Search, pay-per-lead eligibility, Business Profile for home services | Capturing nearby demand for cleaning, plumbing, and electrical businesses |
 
 ### 💼 Sales Division
 
@@ -239,6 +240,8 @@ Turning pipeline into revenue through craft, not CRM busywork.
 | 🏋️ [Sales Coach](sales/sales-coach.md) | Rep development, call coaching, pipeline review facilitation | Making every rep and every deal better through structured coaching |
 | 🎯 [Sales Outreach](specialized/sales-outreach.md) | Cold prospecting, multi-touch cadences, objection handling, proposals | Top-of-funnel B2B outreach — from cold email to booked discovery call |
 | 🧲 [Offer & Lead Gen Strategist](sales/sales-offer-lead-gen-strategist.md) | Offers & lead magnets | Top-of-funnel offer construction and lead gen |
+| ⏱️ [Speed-to-Lead Coordinator](sales/sales-speed-to-lead-coordinator.md) | Five-minute response, 7-day follow-up, lead pipeline, retention | Making sure local service leads get answered, booked, and brought back |
+| 🔎 [Local Agency Prospector](sales/sales-local-agency-prospector.md) | Researched prospect lists, manual conversion audits, CAN-SPAM outreach | Signing home-service clients for a local marketing agency |
 
 ### 📢 Marketing Division
 
@@ -256,6 +259,7 @@ Growing your audience, one authentic interaction at a time.
 | 🌱 [Developer Community Builder](marketing/marketing-developer-community-builder.md) | Discord/forum architecture, contributor programs, community health | Building developer communities that members actually value |
 | 📱 [App Store Optimizer](marketing/marketing-app-store-optimizer.md) | ASO, conversion optimization, discoverability | App marketing, store optimization, app growth |
 | 🌐 [Social Media Strategist](marketing/marketing-social-media-strategist.md) | Cross-platform strategy, campaigns | Overall social strategy, multi-platform campaigns |
+| 🏠 [Local Service Lead System Architect](marketing/marketing-local-service-lead-system-architect.md) | End-to-end local lead systems for home-service businesses | Niche selection, qualified-lead rules, conversion foundation, unit economics, 90-day rollout |
 | 📕 [Xiaohongshu Specialist](marketing/marketing-xiaohongshu-specialist.md) | Lifestyle content, trend-driven strategy | Xiaohongshu growth, aesthetic storytelling, Gen Z audience |
 | 💬 [WeChat Official Account Manager](marketing/marketing-wechat-official-account.md) | Subscriber engagement, content marketing | WeChat OA strategy, community building, conversion optimization |
 | 🧠 [Zhihu Strategist](marketing/marketing-zhihu-strategist.md) | Thought leadership, knowledge-driven engagement | Zhihu authority building, Q&A strategy, lead generation |
