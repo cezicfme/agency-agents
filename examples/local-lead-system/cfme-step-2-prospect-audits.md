@@ -150,7 +150,7 @@ two things that may be costing you quote requests:
 I put together a one-page snapshot. Want me to send it?
 
 {your name}
-CFME Marketing · {physical postal address}
+CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 
@@ -171,7 +171,7 @@ your site and noticed two things that may be costing you quote requests:
 I put together a one-page snapshot. Want me to send it?
 
 {your name}
-CFME Marketing · {physical postal address}
+CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 
@@ -193,7 +193,7 @@ looked at your site and noticed:
 I put together a one-page snapshot. Want me to send it?
 
 {your name}
-CFME Marketing · {physical postal address}
+CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 
@@ -215,7 +215,7 @@ that may make it harder for new customers to find you:
 I put together a one-page snapshot. Want me to send it?
 
 {your name}
-CFME Marketing · {physical postal address}
+CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 
@@ -236,7 +236,7 @@ Montgomery County. I looked at your site this week and noticed two things:
 I put together a one-page snapshot. Want me to send it?
 
 {your name}
-CFME Marketing · {physical postal address}
+CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 

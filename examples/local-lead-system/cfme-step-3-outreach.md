@@ -66,7 +66,7 @@ I put together a one-page snapshot with what I found. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -92,7 +92,7 @@ details. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -116,7 +116,7 @@ I put together a one-page snapshot. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -142,7 +142,7 @@ together a one-page snapshot. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -159,7 +159,7 @@ I run CFME Marketing (Montgomery County). Looking at your site, I noticed:
    high-intent service worth its own page.
 
 I have a one-page snapshot if useful. Reply to {your email}.
-{Your name} · CFME Marketing · {Physical postal address}
+{Your name} · CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 
@@ -179,7 +179,7 @@ impressive. Two things I noticed on your site:
    there's no dedicated page.
 
 I have a one-page snapshot if useful. Reply to {your email}.
-{Your name} · CFME Marketing · {Physical postal address}
+{Your name} · CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 
@@ -201,7 +201,7 @@ I put together a one-page snapshot. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -225,7 +225,7 @@ I put together a one-page snapshot. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -248,7 +248,7 @@ I put together a one-page snapshot. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -272,7 +272,7 @@ I put together a one-page snapshot. Want me to send it?
 
 {Your name}
 CFME Marketing
-{Physical postal address}
+14280 Baltimore Ave #1023, Laurel, MD 20707
 
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
@@ -284,7 +284,7 @@ Not interested? Reply "no thanks" and I won't contact you again.
 Hi {name or team}, following up once. Happy to send the snapshot,
 or I'll leave you alone. Either way, thanks for reading.
 
-{Your name} · CFME Marketing · {Physical postal address}
+{Your name} · CFME Marketing · 14280 Baltimore Ave #1023, Laurel, MD 20707
 Not interested? Reply "no thanks" and I won't contact you again.
 ```
 
