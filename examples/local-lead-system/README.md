@@ -6,6 +6,8 @@ Working files for [workflow-local-service-lead-system.md](../workflow-local-serv
 |---|---|
 | `lead-tracker-template.csv` | One row per inquiry. Copy into Google Sheets, Airtable, or a CRM import. Columns match the pipeline stages `New → Contacted → Qualified → Estimate scheduled → Quote sent → Won/Lost → Completed`. The sample row is marked `(TEST)` and is ignored by the calculator. |
 | `cfme-step-1-pilot-definition.md` | Step 1 output: service choice, ZIP clusters, qualified-lead agreement, offer, pre-launch checklist. |
+| `cfme-step-2-prospect-audits.md` | Step 2 output: method, top-15 audit snapshots, first-touch emails, outreach schedule. |
+| `cfme-prospect-list-moco-cleaning.csv` | 50 researched Montgomery County cleaning businesses with findings and fit scores. |
 | `unit_economics.py` | Planning math (`plan`) and actuals from the tracker (`tracker`). Python 3, no dependencies. |
 
 ```bash
